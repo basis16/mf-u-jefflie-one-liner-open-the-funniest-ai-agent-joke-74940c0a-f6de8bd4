@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/basis16/mf-u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a-f6de8bd4/rank.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 [![reward](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/basis16/mf-u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a-f6de8bd4/reward.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 
-A single-line joke about AI agents, written to `/output/entry.txt` by `main.py`. The joke riffs on the classic agent habit of inventing citations: it cites three sources for one fact — one doesn't exist, one disagrees, and the third is the person who asked.
+A single-line joke about AI agents, written to `/output/entry.txt` by `main.py`. The joke riffs on the classic agent habit of apologizing, reasoning at length and calling a pile of tools — only to deliver the wrong answer with the confidence of someone who has never been wrong.
 
 ## Run it
 
